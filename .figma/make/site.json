@@ -1,0 +1,10 @@
+{
+  "description": "Stream live TV channels and on-demand content with an intuitive interface designed for IPTV users, enhancing your viewing experience effortlessly.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

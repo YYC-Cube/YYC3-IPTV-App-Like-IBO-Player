@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-background: #080a0f;
+  --color-surface: #0e1118;
+  --color-surface2: #141821;
+  --color-surface3: #1c2130;
+  --color-border: #1f2535;
+  --color-border2: #2a3347;
+  --color-accent: #e50914;
+  --color-accent2: #ff6b35;
+  --color-accent-blue: #1a73e8;
+  --color-accent-glow: rgba(229, 9, 20, 0.15);
+  --color-text: #f0f2f7;
+  --color-text2: #8892a4;
+  --color-text3: #4a5568;
+  --color-live: #00d264;
+  --color-premium: #f5c518;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #080a0f;
+  color: #f0f2f7;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3347;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4f6b;
+}
+
+/* Hide scrollbar while not scrolling */
+.scroll-hidden {
+  scrollbar-width: none;
+}
+.scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* Gradient overlays */
+.gradient-overlay {
+  background: linear-gradient(180deg, transparent 0%, rgba(8,10,15,0.7) 50%, #080a0f 100%);
+}
+
+.gradient-left {
+  background: linear-gradient(90deg, #080a0f 0%, transparent 100%);
+}
+
+/* Live badge pulse */
+@keyframes pulse-live {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.live-dot {
+  animation: pulse-live 1.5s ease-in-out infinite;
+}
+
+/* Channel card hover */
+.channel-card:hover .channel-play-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.channel-play-btn {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.2s ease;
+}
+
+/* Video progress bar */
+.progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #e50914;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.progress-bar {
+  -webkit-appearance: none;
+  height: 3px;
+  background: linear-gradient(to right, #e50914 var(--progress, 35%), #2a3347 var(--progress, 35%));
+  border-radius: 2px;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Glow effect for active items */
+.glow-red {
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.3);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(26, 115, 232, 0.3);
+}
+
+/* Shimmer loading */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #141821 25%, #1c2130 50%, #141821 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Smooth transitions */
+.transition-all-smooth {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* EPG timeline */
+.epg-current {
+  position: relative;
+}
+.epg-current::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #e50914;
+  border-radius: 0 2px 2px 0;
+}
+
+/* Backdrop blur support */
+.glass {
+  background: rgba(14, 17, 24, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
