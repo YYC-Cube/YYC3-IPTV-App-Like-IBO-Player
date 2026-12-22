@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-80%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 浏览器端 IPTV 播放器（IBO Player 风格，葡萄牙语界面）：M3U 播放列表拉取与解析、频道分组浏览、HLS 直播播放、VOD、EPG 节目单、搜索与设置。基于 React 19 + hls.js + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
