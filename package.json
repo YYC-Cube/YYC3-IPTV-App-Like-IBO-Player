@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-iptv-app-like-ibo-player", "ai-family", "coverage-gated", "iptv", "player", "playlist", "streaming", "tv", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
