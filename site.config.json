@@ -1,10 +1,15 @@
 {
-  "description": "Stream live TV channels and on-demand content with an intuitive interface designed for IPTV users, enhancing your viewing experience effortlessly.",
+  "description": "类 IBO Player 的 IPTV 直播与点播播放器，支持频道列表与流媒体播放。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ IPTV 播放器",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
